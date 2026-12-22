@@ -1,8 +1,8 @@
 {% set name = "parsedatetime" %}
-{% set version = "2.6" %}
+{% set version = "2.7" %}
 {% set bundle = "tar.gz" %}
-{% set hash = "4cb368fbb18a0b7231f4d76119165451c8d2e35951455dfee97c62a87b04d455" %}
-{% set build = 1 %}
+{% set hash = "4f538350c39ab2ee3433bb582dc76ce5bd13b843eedc86ed78f117979692fc0f" %}
+{% set build = 0 %}
 
 package:
   name: {{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.{{ bundle }}
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.{{ bundle }}
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.{{ bundle }}
   sha256: {{ hash }}
 
 build:
